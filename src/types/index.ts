@@ -11,7 +11,6 @@ export interface TimerSettings {
 export interface AmbienceSound {
   id: string
   label: string
-  src: string
   icon: string
 }
 

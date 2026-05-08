@@ -21,7 +21,7 @@ export function Timer() {
     DEFAULT_SETTINGS,
   )
   const [showSettings, setShowSettings] = useState(false)
-  const { timeDisplay, progress, status, session, start, pause, reset, skipSession, settings } =
+  const { timeDisplay, status, session, start, pause, reset, skipSession, settings } =
     useTimer(savedSettings)
 
   const handleSaveSettings = (newSettings: Partial<TimerSettingsType>) => {
@@ -32,7 +32,7 @@ export function Timer() {
     <>
       <Card className="w-full max-w-md mx-auto">
         <CardContent className="flex flex-col items-center gap-6 pt-6">
-          <TimerDisplay timeDisplay={timeDisplay} session={session} progress={progress} />
+          <TimerDisplay timeDisplay={timeDisplay} session={session} />
           <TimerControls
             status={status}
             onStart={start}

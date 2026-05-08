@@ -3,9 +3,9 @@ import { useAmbience } from "../hooks/useAmbience"
 import { AmbienceCard } from "./AmbienceCard"
 
 const SOUNDS: AmbienceSound[] = [
-  { id: "rain", label: "Rain", src: "/audio/rain.wav", icon: "🌧️" },
-  { id: "cafe", label: "Cafe", src: "/audio/cafe.wav", icon: "☕" },
-  { id: "forest", label: "Forest", src: "/audio/forest.wav", icon: "🌲" },
+  { id: "rain", label: "Rain", icon: "🌧️" },
+  { id: "cafe", label: "Cafe", icon: "☕" },
+  { id: "forest", label: "Forest", icon: "🌲" },
 ]
 
 export function AmbiencePlayer() {
